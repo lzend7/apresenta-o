@@ -1,0 +1,46 @@
+h1 {
+      font-size: 48px;
+      background: linear-gradient(to right, red, blue);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+      margin: 0;
+    }
+body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      background-color: #ffffff;
+      padding: 60px 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+
+ footer {
+      background-color: #ddd;
+      padding: 25px;
+      font-size: 14px;
+    }
+
+img{
+    width: 500px;
+    height: 400px;
+    position: relative;
+    top: 5px;
+}
+
+h2{
+    font-size: 35px;
+      background: linear-gradient(to right, red, blue);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+      margin: 0;
+}
